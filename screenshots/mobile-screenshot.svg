@@ -1,0 +1,47 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mobile phone frame -->
+  <rect width="375" height="812" rx="40" fill="#1a1a1a"/>
+  <rect x="15" y="15" width="345" height="782" rx="25" fill="#ffffff"/>
+  
+  <!-- Status bar -->
+  <rect x="15" y="15" width="345" height="44" rx="25" fill="#3b82f6"/>
+  <text x="187.5" y="40" text-anchor="middle" fill="white" font-family="Arial" font-size="16" font-weight="bold">GameTodo</text>
+  
+  <!-- Header -->
+  <rect x="30" y="80" width="315" height="60" rx="10" fill="#f3f4f6"/>
+  <text x="187.5" y="105" text-anchor="middle" fill="#1f2937" font-family="Arial" font-size="18" font-weight="bold">My Tasks</text>
+  <text x="187.5" y="125" text-anchor="middle" fill="#6b7280" font-family="Arial" font-size="12">Complete tasks to earn points!</text>
+  
+  <!-- Task items -->
+  <rect x="30" y="160" width="315" height="50" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <circle cx="50" cy="185" r="12" fill="#3b82f6"/>
+  <text x="50" y="190" text-anchor="middle" fill="white" font-family="Arial" font-size="12">✓</text>
+  <text x="75" y="190" fill="#1f2937" font-family="Arial" font-size="14">Buy groceries</text>
+  <text x="300" y="190" text-anchor="end" fill="#10b981" font-family="Arial" font-size="12">+10 pts</text>
+  
+  <rect x="30" y="220" width="315" height="50" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <circle cx="50" cy="245" r="12" fill="#e5e7eb"/>
+  <text x="75" y="250" fill="#6b7280" font-family="Arial" font-size="14">Finish project report</text>
+  <text x="300" y="250" text-anchor="end" fill="#f59e0b" font-family="Arial" font-size="12">+25 pts</text>
+  
+  <rect x="30" y="280" width="315" height="50" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <circle cx="50" cy="305" r="12" fill="#e5e7eb"/>
+  <text x="75" y="310" fill="#6b7280" font-family="Arial" font-size="14">Call dentist</text>
+  <text x="300" y="310" text-anchor="end" fill="#ef4444" font-family="Arial" font-size="12">+5 pts</text>
+  
+  <!-- Add task button -->
+  <rect x="30" y="360" width="315" height="50" rx="25" fill="#3b82f6"/>
+  <text x="187.5" y="385" text-anchor="middle" fill="white" font-family="Arial" font-size="16" font-weight="bold">+ Add New Task</text>
+  
+  <!-- Progress section -->
+  <rect x="30" y="440" width="315" height="80" rx="10" fill="#f8fafc"/>
+  <text x="187.5" y="465" text-anchor="middle" fill="#1f2937" font-family="Arial" font-size="16" font-weight="bold">Today's Progress</text>
+  <rect x="50" y="480" width="275" height="8" rx="4" fill="#e5e7eb"/>
+  <rect x="50" y="480" width="92" height="8" rx="4" fill="#10b981"/>
+  <text x="187.5" y="505" text-anchor="middle" fill="#6b7280" font-family="Arial" font-size="12">1 of 3 tasks completed</text>
+  
+  <!-- Points display -->
+  <rect x="30" y="540" width="315" height="60" rx="10" fill="#fef3c7"/>
+  <text x="187.5" y="565" text-anchor="middle" fill="#92400e" font-family="Arial" font-size="16" font-weight="bold">Total Points: 10</text>
+  <text x="187.5" y="585" text-anchor="middle" fill="#a16207" font-family="Arial" font-size="12">Keep going to unlock achievements!</text>
+</svg>

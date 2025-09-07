@@ -1,0 +1,64 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Desktop background -->
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  
+  <!-- Browser window -->
+  <rect x="40" y="40" width="1200" height="640" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  
+  <!-- Browser header -->
+  <rect x="40" y="40" width="1200" height="40" rx="8" fill="#f3f4f6"/>
+  <circle cx="60" cy="60" r="6" fill="#ef4444"/>
+  <circle cx="80" cy="60" r="6" fill="#f59e0b"/>
+  <circle cx="100" cy="60" r="6" fill="#10b981"/>
+  <rect x="120" y="50" width="800" height="20" rx="10" fill="#ffffff"/>
+  <text x="130" y="63" fill="#6b7280" font-family="Arial" font-size="12">GameTodo - Gamified To-Do List</text>
+  
+  <!-- App header -->
+  <rect x="60" y="100" width="1160" height="80" rx="10" fill="#3b82f6"/>
+  <text x="640" y="130" text-anchor="middle" fill="white" font-family="Arial" font-size="24" font-weight="bold">GameTodo</text>
+  <text x="640" y="155" text-anchor="middle" fill="#dbeafe" font-family="Arial" font-size="14">Gamified To-Do List - Make task management fun!</text>
+  
+  <!-- Main content area -->
+  <rect x="60" y="200" width="1160" height="460" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  
+  <!-- Task list -->
+  <text x="80" y="230" fill="#1f2937" font-family="Arial" font-size="18" font-weight="bold">Today's Tasks</text>
+  
+  <!-- Task items -->
+  <rect x="80" y="250" width="1120" height="60" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <circle cx="110" cy="280" r="15" fill="#3b82f6"/>
+  <text x="110" y="286" text-anchor="middle" fill="white" font-family="Arial" font-size="12">✓</text>
+  <text x="140" y="285" fill="#1f2937" font-family="Arial" font-size="16">Complete project documentation</text>
+  <text x="1100" y="285" text-anchor="end" fill="#10b981" font-family="Arial" font-size="14">+50 pts</text>
+  
+  <rect x="80" y="320" width="1120" height="60" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <circle cx="110" cy="350" r="15" fill="#e5e7eb"/>
+  <text x="140" y="355" fill="#6b7280" font-family="Arial" font-size="16">Review team feedback</text>
+  <text x="1100" y="355" text-anchor="end" fill="#f59e0b" font-family="Arial" font-size="14">+30 pts</text>
+  
+  <rect x="80" y="390" width="1120" height="60" rx="8" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+  <circle cx="110" cy="420" r="15" fill="#e5e7eb"/>
+  <text x="140" y="425" fill="#6b7280" font-family="Arial" font-size="16">Plan next sprint</text>
+  <text x="1100" y="425" text-anchor="end" fill="#ef4444" font-family="Arial" font-size="14">+40 pts</text>
+  
+  <!-- Add task section -->
+  <rect x="80" y="470" width="800" height="50" rx="25" fill="#f3f4f6"/>
+  <text x="100" y="495" fill="#6b7280" font-family="Arial" font-size="14">Add a new task...</text>
+  
+  <rect x="900" y="470" width="120" height="50" rx="25" fill="#3b82f6"/>
+  <text x="960" y="495" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">Add Task</text>
+  
+  <!-- Sidebar with stats -->
+  <rect x="1000" y="250" width="200" height="200" rx="10" fill="#f8fafc" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="1100" y="275" text-anchor="middle" fill="#1f2937" font-family="Arial" font-size="16" font-weight="bold">Progress</text>
+  
+  <rect x="1020" y="290" width="160" height="10" rx="5" fill="#e5e7eb"/>
+  <rect x="1020" y="290" width="53" height="10" rx="5" fill="#10b981"/>
+  <text x="1100" y="320" text-anchor="middle" fill="#6b7280" font-family="Arial" font-size="12">1 of 3 completed</text>
+  
+  <text x="1100" y="350" text-anchor="middle" fill="#1f2937" font-family="Arial" font-size="14" font-weight="bold">Total Points</text>
+  <text x="1100" y="370" text-anchor="middle" fill="#3b82f6" font-family="Arial" font-size="24" font-weight="bold">50</text>
+  
+  <text x="1100" y="400" text-anchor="middle" fill="#6b7280" font-family="Arial" font-size="12">Achievements Unlocked</text>
+  <text x="1100" y="420" text-anchor="middle" fill="#f59e0b" font-family="Arial" font-size="14">🏆 First Task</text>
+</svg>
